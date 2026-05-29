@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus 3 Botões</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0b0f1a 0%, #0f1422 100%);
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            text-align: center;
+            padding: 2rem;
+        }
+
+        h1 {
+            font-size: 3rem;
+            background: linear-gradient(135deg, #FFFFFF, #80c0ff, #3c7eff);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            margin-bottom: 2rem;
+        }
+
+        .botoes {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            align-items: center;
+        }
+
+        .btn {
+            background: linear-gradient(95deg, #1d3557, #2c5282);
+            border: none;
+            color: white;
+            font-weight: bold;
+            font-size: 1.5rem;
+            padding: 1rem 2rem;
+            width: 300px;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: 0.2s;
+            font-family: inherit;
+            border: 1px solid #5f9eff;
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+        }
+
+        .btn:hover {
+            background: linear-gradient(95deg, #2b4f7c, #3b6eb0);
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0, 100, 255, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Meus Links</h1>
+        <div class="botoes">
+            <a href="https://quadnicon.github.io/meus-links/index.html" class="btn">Portfólio</a>
+            <a href="https://www.linkedin.com/in/jo%C3%A3o-henrique-69181640b/" class="btn">LinkedIn</a>
+            <a href="https://quadnicon.github.io/Unidade-Polo/" class="btn">Página Polo</a>
+        </div>
+    </div>
+</body>
+</html>
